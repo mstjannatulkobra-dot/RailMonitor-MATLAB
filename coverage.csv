@@ -1,0 +1,6 @@
+,CPU,Memory,Timeout,Errors
+Login,2,8,12,5
+Train search,11,6,3,4
+Reservation,4,5,3,9
+Payment,7,3,13,8
+Confirmation,10,3,7,6

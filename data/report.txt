@@ -1,0 +1,541 @@
+RAILMONITOR / SYNTHETIC EXPERIMENT ONLY
+3690 ticks | Mean service availability 96.22% | Completed recoveries 129
+Mean detection delay 0.00 ticks | Mean start-to-restoration 5.41 ticks
+Held-out 500 rows | class accuracy / binary recall / false alarm rate (percent)
+Tree 97.40 99.25 4.00
+Rules 88.00 87.00 1.00
+Confusion matrix: actual rows, predicted columns. IDs below.
+1 | Service: Login | Class: Normal
+2 | Service: Train search | Class: CPU overload
+3 | Service: Reservation | Class: Memory pressure
+4 | Service: Payment | Class: Network timeout
+5 | Service: Confirmation | Class: Service errors
+History: peak metrics across services per tick. Waiting services remain responsive.
+Events (simulation ticks)
+  0001   |   Ready. Select Start or Generate Failure.
+  0002   |   Simulation started
+  0961   |   Simulation paused
+  0961   |   Fault scheduled for Payment at next sample
+  0962   |   AI alert: Payment / Network timeout
+  0962   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  0963   |   Booking flow restored in simulation.
+  0964   |   Simulation started
+  0967   |   Fault scheduled for Payment at next sample
+  0968   |   AI alert: Payment / Network timeout
+  0973   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  0974   |   Booking flow restored in simulation.
+  0980   |   Fault scheduled for Confirmation at next sample
+  0981   |   AI alert: Confirmation / CPU overload
+  0984   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  0985   |   Booking flow restored in simulation.
+  1000   |   Fault scheduled for Reservation at next sample
+  1001   |   AI alert: Reservation / Network timeout
+  1005   |   Approved simulated recovery: Reservation / Restore connectivity and reconcile pending status
+  1006   |   Booking flow restored in simulation.
+  1020   |   Fault scheduled for Payment at next sample
+  1021   |   AI alert: Payment / Network timeout
+  1022   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  1023   |   Booking flow restored in simulation.
+  1040   |   Fault scheduled for Confirmation at next sample
+  1041   |   AI alert: Confirmation / Memory pressure
+  1043   |   Approved simulated recovery: Confirmation / Recycle the affected worker
+  1044   |   Booking flow restored in simulation.
+  1060   |   Fault scheduled for Reservation at next sample
+  1061   |   AI alert: Reservation / Memory pressure
+  1101   |   Approved simulated recovery: Reservation / Recycle the affected worker
+  1102   |   Booking flow restored in simulation.
+  1120   |   Fault scheduled for Confirmation at next sample
+  1121   |   AI alert: Confirmation / Network timeout
+  1132   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  1133   |   Booking flow restored in simulation.
+  1140   |   Fault scheduled for Login at next sample
+  1141   |   AI alert: Login / Network timeout
+  1150   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  1151   |   Booking flow restored in simulation.
+  1160   |   Fault scheduled for Payment at next sample
+  1161   |   AI alert: Payment / CPU overload
+  1162   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  1163   |   Booking flow restored in simulation.
+  1180   |   Fault scheduled for Train search at next sample
+  1181   |   AI alert: Train search / Service errors
+  1183   |   Approved simulated recovery: Train search / Roll back the simulated service change
+  1184   |   Booking flow restored in simulation.
+  1200   |   Fault scheduled for Confirmation at next sample
+  1201   |   AI alert: Confirmation / CPU overload
+  1201   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  1202   |   Booking flow restored in simulation.
+  1220   |   Fault scheduled for Confirmation at next sample
+  1221   |   AI alert: Confirmation / Memory pressure
+  1222   |   Approved simulated recovery: Confirmation / Recycle the affected worker
+  1223   |   Booking flow restored in simulation.
+  1240   |   Fault scheduled for Train search at next sample
+  1241   |   AI alert: Train search / CPU overload
+  1243   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  1244   |   Booking flow restored in simulation.
+  1260   |   Fault scheduled for Confirmation at next sample
+  1261   |   AI alert: Confirmation / Service errors
+  1264   |   Approved simulated recovery: Confirmation / Roll back the simulated service change
+  1265   |   Booking flow restored in simulation.
+  1280   |   Fault scheduled for Login at next sample
+  1281   |   AI alert: Login / Network timeout
+  1282   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  1283   |   Booking flow restored in simulation.
+  1300   |   Fault scheduled for Login at next sample
+  1301   |   AI alert: Login / Service errors
+  1306   |   Approved simulated recovery: Login / Roll back the simulated service change
+  1307   |   Booking flow restored in simulation.
+  1320   |   Fault scheduled for Reservation at next sample
+  1321   |   AI alert: Reservation / CPU overload
+  1322   |   Approved simulated recovery: Reservation / Shift load to a spare instance
+  1323   |   Booking flow restored in simulation.
+  1340   |   Fault scheduled for Reservation at next sample
+  1341   |   AI alert: Reservation / CPU overload
+  1342   |   Approved simulated recovery: Reservation / Shift load to a spare instance
+  1343   |   Booking flow restored in simulation.
+  1360   |   Fault scheduled for Payment at next sample
+  1361   |   AI alert: Payment / CPU overload
+  1362   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  1363   |   Booking flow restored in simulation.
+  1380   |   Fault scheduled for Payment at next sample
+  1381   |   AI alert: Payment / Network timeout
+  1385   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  1386   |   Booking flow restored in simulation.
+  1400   |   Fault scheduled for Train search at next sample
+  1401   |   AI alert: Train search / Network timeout
+  1407   |   Approved simulated recovery: Train search / Restore connectivity and reconcile pending status
+  1408   |   Booking flow restored in simulation.
+  1420   |   Fault scheduled for Login at next sample
+  1421   |   AI alert: Login / CPU overload
+  1422   |   Approved simulated recovery: Login / Shift load to a spare instance
+  1423   |   Booking flow restored in simulation.
+  1440   |   Fault scheduled for Reservation at next sample
+  1441   |   AI alert: Reservation / Service errors
+  1452   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  1453   |   Booking flow restored in simulation.
+  1460   |   Fault scheduled for Train search at next sample
+  1461   |   AI alert: Train search / Network timeout
+  1473   |   Approved simulated recovery: Train search / Restore connectivity and reconcile pending status
+  1474   |   Booking flow restored in simulation.
+  1480   |   Fault scheduled for Login at next sample
+  1481   |   AI alert: Login / Memory pressure
+  1481   |   Approved simulated recovery: Login / Recycle the affected worker
+  1482   |   Booking flow restored in simulation.
+  1500   |   Fault scheduled for Confirmation at next sample
+  1501   |   AI alert: Confirmation / CPU overload
+  1501   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  1502   |   Booking flow restored in simulation.
+  1502   |   No matching AI alert. Recovery blocked.
+  1520   |   Fault scheduled for Login at next sample
+  1521   |   AI alert: Login / Memory pressure
+  1539   |   Approved simulated recovery: Login / Recycle the affected worker
+  1540   |   Booking flow restored in simulation.
+  1540   |   Fault scheduled for Payment at next sample
+  1541   |   AI alert: Payment / Service errors
+  1547   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  1548   |   Booking flow restored in simulation.
+  1560   |   Fault scheduled for Login at next sample
+  1561   |   AI alert: Login / Memory pressure
+  1567   |   Approved simulated recovery: Login / Recycle the affected worker
+  1568   |   Booking flow restored in simulation.
+  1580   |   Fault scheduled for Login at next sample
+  1581   |   AI alert: Login / Network timeout
+  1582   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  1583   |   Booking flow restored in simulation.
+  1600   |   Fault scheduled for Train search at next sample
+  1601   |   AI alert: Train search / Memory pressure
+  1602   |   Approved simulated recovery: Train search / Recycle the affected worker
+  1603   |   Booking flow restored in simulation.
+  1620   |   Fault scheduled for Payment at next sample
+  1621   |   AI alert: Payment / Service errors
+  1622   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  1623   |   Booking flow restored in simulation.
+  1640   |   Fault scheduled for Payment at next sample
+  1641   |   AI alert: Payment / Network timeout
+  1647   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  1648   |   Booking flow restored in simulation.
+  1648   |   No matching AI alert. Recovery blocked.
+  1660   |   Fault scheduled for Payment at next sample
+  1661   |   AI alert: Payment / Service errors
+  1664   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  1665   |   Booking flow restored in simulation.
+  1680   |   Fault scheduled for Login at next sample
+  1681   |   AI alert: Login / Memory pressure
+  1681   |   Approved simulated recovery: Login / Recycle the affected worker
+  1682   |   Booking flow restored in simulation.
+  1700   |   Fault scheduled for Confirmation at next sample
+  1701   |   AI alert: Confirmation / Service errors
+  1708   |   Approved simulated recovery: Confirmation / Roll back the simulated service change
+  1709   |   Booking flow restored in simulation.
+  1720   |   Fault scheduled for Train search at next sample
+  1721   |   AI alert: Train search / CPU overload
+  1722   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  1723   |   Booking flow restored in simulation.
+  1740   |   Fault scheduled for Reservation at next sample
+  1741   |   AI alert: Reservation / Memory pressure
+  1741   |   Approved simulated recovery: Reservation / Recycle the affected worker
+  1742   |   Booking flow restored in simulation.
+  1760   |   Fault scheduled for Payment at next sample
+  1761   |   AI alert: Payment / Network timeout
+  1771   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  1772   |   Booking flow restored in simulation.
+  1780   |   Fault scheduled for Train search at next sample
+  1781   |   AI alert: Train search / CPU overload
+  1781   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  1782   |   Booking flow restored in simulation.
+  1800   |   Fault scheduled for Login at next sample
+  1801   |   AI alert: Login / Network timeout
+  1801   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  1802   |   Booking flow restored in simulation.
+  1820   |   Fault scheduled for Confirmation at next sample
+  1821   |   AI alert: Confirmation / CPU overload
+  1822   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  1823   |   Booking flow restored in simulation.
+  1840   |   Fault scheduled for Confirmation at next sample
+  1841   |   AI alert: Confirmation / CPU overload
+  1842   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  1843   |   Booking flow restored in simulation.
+  1860   |   Fault scheduled for Login at next sample
+  1861   |   AI alert: Login / Service errors
+  1862   |   Approved simulated recovery: Login / Roll back the simulated service change
+  1863   |   Booking flow restored in simulation.
+  1880   |   Fault scheduled for Train search at next sample
+  1881   |   AI alert: Train search / CPU overload
+  1881   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  1882   |   Booking flow restored in simulation.
+  1900   |   Fault scheduled for Reservation at next sample
+  1901   |   AI alert: Reservation / Service errors
+  1901   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  1902   |   Booking flow restored in simulation.
+  1920   |   Fault scheduled for Payment at next sample
+  1921   |   AI alert: Payment / CPU overload
+  1922   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  1923   |   Booking flow restored in simulation.
+  1939   |   No matching AI alert. Recovery blocked.
+  1940   |   Fault scheduled for Reservation at next sample
+  1941   |   AI alert: Reservation / CPU overload
+  1945   |   Approved simulated recovery: Reservation / Shift load to a spare instance
+  1946   |   Booking flow restored in simulation.
+  1960   |   Fault scheduled for Confirmation at next sample
+  1961   |   AI alert: Confirmation / Service errors
+  1969   |   Approved simulated recovery: Confirmation / Roll back the simulated service change
+  1970   |   Booking flow restored in simulation.
+  1980   |   Fault scheduled for Train search at next sample
+  1981   |   AI alert: Train search / Memory pressure
+  1982   |   Approved simulated recovery: Train search / Recycle the affected worker
+  1983   |   Booking flow restored in simulation.
+  2000   |   Fault scheduled for Confirmation at next sample
+  2001   |   AI alert: Confirmation / Network timeout
+  2002   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  2003   |   Booking flow restored in simulation.
+  2020   |   Fault scheduled for Confirmation at next sample
+  2021   |   AI alert: Confirmation / Network timeout
+  2024   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  2025   |   Booking flow restored in simulation.
+  2040   |   Fault scheduled for Reservation at next sample
+  2041   |   AI alert: Reservation / Memory pressure
+  2042   |   Approved simulated recovery: Reservation / Recycle the affected worker
+  2043   |   Booking flow restored in simulation.
+  2060   |   Fault scheduled for Login at next sample
+  2061   |   AI alert: Login / Network timeout
+  2062   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  2063   |   Booking flow restored in simulation.
+  2080   |   Fault scheduled for Login at next sample
+  2081   |   AI alert: Login / Network timeout
+  2083   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  2084   |   Booking flow restored in simulation.
+  2100   |   Fault scheduled for Confirmation at next sample
+  2101   |   AI alert: Confirmation / Service errors
+  2187   |   Approved simulated recovery: Confirmation / Roll back the simulated service change
+  2188   |   Booking flow restored in simulation.
+  2200   |   Fault scheduled for Train search at next sample
+  2201   |   AI alert: Train search / CPU overload
+  2236   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  2237   |   Booking flow restored in simulation.
+  2240   |   Fault scheduled for Reservation at next sample
+  2241   |   AI alert: Reservation / Service errors
+  2263   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  2264   |   Booking flow restored in simulation.
+  2264   |   No matching AI alert. Recovery blocked.
+  2280   |   Fault scheduled for Login at next sample
+  2281   |   AI alert: Login / Service errors
+  2286   |   Approved simulated recovery: Login / Roll back the simulated service change
+  2287   |   Booking flow restored in simulation.
+  2300   |   Fault scheduled for Login at next sample
+  2301   |   AI alert: Login / Network timeout
+  2303   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  2304   |   Booking flow restored in simulation.
+  2320   |   Fault scheduled for Train search at next sample
+  2321   |   AI alert: Train search / Memory pressure
+  2325   |   Approved simulated recovery: Train search / Recycle the affected worker
+  2326   |   Booking flow restored in simulation.
+  2340   |   Fault scheduled for Payment at next sample
+  2341   |   AI alert: Payment / Service errors
+  2342   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  2343   |   Booking flow restored in simulation.
+  2360   |   Fault scheduled for Train search at next sample
+  2361   |   AI alert: Train search / CPU overload
+  2365   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  2366   |   Booking flow restored in simulation.
+  2380   |   Fault scheduled for Payment at next sample
+  2381   |   AI alert: Payment / Service errors
+  2382   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  2383   |   Booking flow restored in simulation.
+  2400   |   Fault scheduled for Payment at next sample
+  2401   |   AI alert: Payment / CPU overload
+  2402   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  2403   |   Booking flow restored in simulation.
+  2420   |   Fault scheduled for Reservation at next sample
+  2421   |   AI alert: Reservation / Memory pressure
+  2422   |   Approved simulated recovery: Reservation / Recycle the affected worker
+  2423   |   Booking flow restored in simulation.
+  2440   |   Fault scheduled for Payment at next sample
+  2441   |   AI alert: Payment / CPU overload
+  2444   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  2445   |   Booking flow restored in simulation.
+  2460   |   Fault scheduled for Reservation at next sample
+  2461   |   AI alert: Reservation / Service errors
+  2468   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  2469   |   Booking flow restored in simulation.
+  2480   |   Fault scheduled for Login at next sample
+  2481   |   AI alert: Login / Memory pressure
+  2483   |   Approved simulated recovery: Login / Recycle the affected worker
+  2484   |   Booking flow restored in simulation.
+  2500   |   Fault scheduled for Reservation at next sample
+  2501   |   AI alert: Reservation / Network timeout
+  2502   |   Approved simulated recovery: Reservation / Restore connectivity and reconcile pending status
+  2503   |   Booking flow restored in simulation.
+  2520   |   Fault scheduled for Login at next sample
+  2521   |   AI alert: Login / Network timeout
+  2523   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  2524   |   Booking flow restored in simulation.
+  2540   |   Fault scheduled for Login at next sample
+  2541   |   AI alert: Login / Service errors
+  2542   |   Approved simulated recovery: Login / Roll back the simulated service change
+  2543   |   Booking flow restored in simulation.
+  2560   |   Fault scheduled for Train search at next sample
+  2561   |   AI alert: Train search / Service errors
+  2561   |   Approved simulated recovery: Train search / Roll back the simulated service change
+  2562   |   Booking flow restored in simulation.
+  2580   |   Fault scheduled for Train search at next sample
+  2581   |   AI alert: Train search / Memory pressure
+  2581   |   Approved simulated recovery: Train search / Recycle the affected worker
+  2582   |   Booking flow restored in simulation.
+  2600   |   Fault scheduled for Login at next sample
+  2601   |   AI alert: Login / Network timeout
+  2602   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  2603   |   Booking flow restored in simulation.
+  2620   |   Fault scheduled for Train search at next sample
+  2621   |   AI alert: Train search / Network timeout
+  2630   |   Approved simulated recovery: Train search / Restore connectivity and reconcile pending status
+  2631   |   Booking flow restored in simulation.
+  2640   |   Fault scheduled for Payment at next sample
+  2641   |   AI alert: Payment / Memory pressure
+  2653   |   Approved simulated recovery: Payment / Recycle the affected worker
+  2654   |   Booking flow restored in simulation.
+  2654   |   No matching AI alert. Recovery blocked.
+  2660   |   Fault scheduled for Confirmation at next sample
+  2661   |   AI alert: Confirmation / Network timeout
+  2672   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  2673   |   Booking flow restored in simulation.
+  2680   |   Fault scheduled for Login at next sample
+  2681   |   AI alert: Login / Network timeout
+  2693   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  2694   |   Booking flow restored in simulation.
+  2700   |   Fault scheduled for Payment at next sample
+  2701   |   AI alert: Payment / Network timeout
+  2704   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  2705   |   Booking flow restored in simulation.
+  2720   |   Fault scheduled for Train search at next sample
+  2721   |   AI alert: Train search / Service errors
+  2722   |   Approved simulated recovery: Train search / Roll back the simulated service change
+  2723   |   Booking flow restored in simulation.
+  2740   |   Fault scheduled for Confirmation at next sample
+  2741   |   AI alert: Confirmation / CPU overload
+  2744   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  2745   |   Booking flow restored in simulation.
+  2760   |   Fault scheduled for Confirmation at next sample
+  2761   |   AI alert: Confirmation / Network timeout
+  2762   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  2763   |   Booking flow restored in simulation.
+  2780   |   Fault scheduled for Reservation at next sample
+  2781   |   AI alert: Reservation / Memory pressure
+  2781   |   Approved simulated recovery: Reservation / Recycle the affected worker
+  2782   |   Booking flow restored in simulation.
+  2800   |   Fault scheduled for Payment at next sample
+  2801   |   AI alert: Payment / Network timeout
+  2802   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  2803   |   Booking flow restored in simulation.
+  2820   |   Fault scheduled for Payment at next sample
+  2821   |   AI alert: Payment / Network timeout
+  2826   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  2827   |   Booking flow restored in simulation.
+  2840   |   Fault scheduled for Login at next sample
+  2841   |   AI alert: Login / Service errors
+  2842   |   Approved simulated recovery: Login / Roll back the simulated service change
+  2843   |   Booking flow restored in simulation.
+  2860   |   Fault scheduled for Train search at next sample
+  2861   |   AI alert: Train search / CPU overload
+  2862   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  2863   |   Booking flow restored in simulation.
+  2880   |   Fault scheduled for Payment at next sample
+  2881   |   AI alert: Payment / Memory pressure
+  2881   |   Approved simulated recovery: Payment / Recycle the affected worker
+  2882   |   Booking flow restored in simulation.
+  2900   |   Fault scheduled for Payment at next sample
+  2901   |   AI alert: Payment / Network timeout
+  2906   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  2907   |   Booking flow restored in simulation.
+  2920   |   Fault scheduled for Train search at next sample
+  2921   |   AI alert: Train search / Memory pressure
+  2930   |   Approved simulated recovery: Train search / Recycle the affected worker
+  2931   |   Booking flow restored in simulation.
+  2940   |   Fault scheduled for Reservation at next sample
+  2941   |   AI alert: Reservation / Network timeout
+  2941   |   Approved simulated recovery: Reservation / Restore connectivity and reconcile pending status
+  2942   |   Booking flow restored in simulation.
+  2960   |   Fault scheduled for Payment at next sample
+  2961   |   AI alert: Payment / Service errors
+  2962   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  2963   |   Booking flow restored in simulation.
+  2980   |   Fault scheduled for Confirmation at next sample
+  2981   |   AI alert: Confirmation / CPU overload
+  2984   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  2985   |   Booking flow restored in simulation.
+  3000   |   Fault scheduled for Train search at next sample
+  3001   |   AI alert: Train search / Service errors
+  3001   |   Approved simulated recovery: Train search / Roll back the simulated service change
+  3002   |   Booking flow restored in simulation.
+  3020   |   Fault scheduled for Reservation at next sample
+  3021   |   AI alert: Reservation / CPU overload
+  3021   |   Approved simulated recovery: Reservation / Shift load to a spare instance
+  3023   |   Booking flow restored in simulation.
+  3040   |   Fault scheduled for Confirmation at next sample
+  3041   |   AI alert: Confirmation / Service errors
+  3042   |   Approved simulated recovery: Confirmation / Roll back the simulated service change
+  3043   |   Booking flow restored in simulation.
+  3060   |   Fault scheduled for Confirmation at next sample
+  3061   |   AI alert: Confirmation / CPU overload
+  3062   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  3063   |   Booking flow restored in simulation.
+  3080   |   Fault scheduled for Confirmation at next sample
+  3081   |   AI alert: Confirmation / CPU overload
+  3081   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  3082   |   Booking flow restored in simulation.
+  3100   |   Fault scheduled for Train search at next sample
+  3101   |   AI alert: Train search / Memory pressure
+  3102   |   Approved simulated recovery: Train search / Recycle the affected worker
+  3103   |   Booking flow restored in simulation.
+  3120   |   Fault scheduled for Payment at next sample
+  3121   |   AI alert: Payment / CPU overload
+  3122   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  3123   |   Booking flow restored in simulation.
+  3140   |   Fault scheduled for Confirmation at next sample
+  3141   |   AI alert: Confirmation / Memory pressure
+  3142   |   Approved simulated recovery: Confirmation / Recycle the affected worker
+  3143   |   Booking flow restored in simulation.
+  3160   |   Fault scheduled for Payment at next sample
+  3161   |   AI alert: Payment / CPU overload
+  3161   |   Approved simulated recovery: Payment / Shift load to a spare instance
+  3162   |   Booking flow restored in simulation.
+  3180   |   Fault scheduled for Reservation at next sample
+  3181   |   AI alert: Reservation / Service errors
+  3183   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  3184   |   Booking flow restored in simulation.
+  3200   |   Fault scheduled for Login at next sample
+  3201   |   AI alert: Login / Network timeout
+  3208   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  3209   |   Booking flow restored in simulation.
+  3220   |   Fault scheduled for Payment at next sample
+  3221   |   AI alert: Payment / Service errors
+  3224   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  3225   |   Booking flow restored in simulation.
+  3240   |   Fault scheduled for Login at next sample
+  3241   |   AI alert: Login / Memory pressure
+  3242   |   Approved simulated recovery: Login / Recycle the affected worker
+  3243   |   Booking flow restored in simulation.
+  3260   |   Fault scheduled for Reservation at next sample
+  3261   |   AI alert: Reservation / Service errors
+  3263   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  3264   |   Booking flow restored in simulation.
+  3272   |   No matching AI alert. Recovery blocked.
+  3280   |   Fault scheduled for Confirmation at next sample
+  3281   |   AI alert: Confirmation / Service errors
+  3284   |   Approved simulated recovery: Confirmation / Roll back the simulated service change
+  3285   |   Booking flow restored in simulation.
+  3300   |   Fault scheduled for Login at next sample
+  3301   |   AI alert: Login / Memory pressure
+  3302   |   Approved simulated recovery: Login / Recycle the affected worker
+  3303   |   Booking flow restored in simulation.
+  3320   |   Fault scheduled for Reservation at next sample
+  3321   |   AI alert: Reservation / Service errors
+  3326   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  3327   |   Booking flow restored in simulation.
+  3340   |   Fault scheduled for Login at next sample
+  3341   |   AI alert: Login / Memory pressure
+  3344   |   Approved simulated recovery: Login / Recycle the affected worker
+  3345   |   Booking flow restored in simulation.
+  3360   |   Fault scheduled for Reservation at next sample
+  3361   |   AI alert: Reservation / Service errors
+  3365   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  3366   |   Booking flow restored in simulation.
+  3380   |   Fault scheduled for Payment at next sample
+  3381   |   AI alert: Payment / Network timeout
+  3382   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  3383   |   Booking flow restored in simulation.
+  3400   |   Fault scheduled for Train search at next sample
+  3401   |   AI alert: Train search / CPU overload
+  3402   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  3403   |   Booking flow restored in simulation.
+  3420   |   Fault scheduled for Payment at next sample
+  3421   |   AI alert: Payment / Memory pressure
+  3422   |   Approved simulated recovery: Payment / Recycle the affected worker
+  3423   |   Booking flow restored in simulation.
+  3440   |   Fault scheduled for Train search at next sample
+  3441   |   AI alert: Train search / CPU overload
+  3442   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  3443   |   Booking flow restored in simulation.
+  3460   |   Fault scheduled for Payment at next sample
+  3461   |   AI alert: Payment / Network timeout
+  3473   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  3474   |   Booking flow restored in simulation.
+  3480   |   Fault scheduled for Login at next sample
+  3481   |   AI alert: Login / CPU overload
+  3482   |   Approved simulated recovery: Login / Shift load to a spare instance
+  3483   |   Booking flow restored in simulation.
+  3500   |   Fault scheduled for Confirmation at next sample
+  3501   |   AI alert: Confirmation / CPU overload
+  3502   |   Approved simulated recovery: Confirmation / Shift load to a spare instance
+  3503   |   Booking flow restored in simulation.
+  3520   |   Fault scheduled for Train search at next sample
+  3521   |   AI alert: Train search / CPU overload
+  3522   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  3523   |   Booking flow restored in simulation.
+  3540   |   Fault scheduled for Payment at next sample
+  3541   |   AI alert: Payment / Service errors
+  3542   |   Approved simulated recovery: Payment / Roll back the simulated service change
+  3543   |   Booking flow restored in simulation.
+  3560   |   Fault scheduled for Login at next sample
+  3561   |   AI alert: Login / Network timeout
+  3561   |   Approved simulated recovery: Login / Restore connectivity and reconcile pending status
+  3563   |   Booking flow restored in simulation.
+  3580   |   Fault scheduled for Confirmation at next sample
+  3581   |   AI alert: Confirmation / Network timeout
+  3585   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  3586   |   Booking flow restored in simulation.
+  3600   |   Fault scheduled for Reservation at next sample
+  3601   |   AI alert: Reservation / Service errors
+  3603   |   Approved simulated recovery: Reservation / Roll back the simulated service change
+  3604   |   Booking flow restored in simulation.
+  3620   |   Fault scheduled for Payment at next sample
+  3621   |   AI alert: Payment / Network timeout
+  3622   |   Approved simulated recovery: Payment / Restore connectivity and reconcile pending status
+  3623   |   Booking flow restored in simulation.
+  3640   |   Fault scheduled for Confirmation at next sample
+  3641   |   AI alert: Confirmation / Network timeout
+  3653   |   Approved simulated recovery: Confirmation / Restore connectivity and reconcile pending status
+  3654   |   Booking flow restored in simulation.
+  3660   |   Fault scheduled for Train search at next sample
+  3661   |   AI alert: Train search / CPU overload
+  3686   |   Approved simulated recovery: Train search / Shift load to a spare instance
+  3687   |   Booking flow restored in simulation.
+  3690   |   Simulation paused
